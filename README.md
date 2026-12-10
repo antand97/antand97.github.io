@@ -33,7 +33,7 @@ node tests/physics.test.js       # physics tests (Node 18+)
   influence only Lambert pulls. Mass ratio Lambert/Tsiolkovsky = Moon/Earth.
 - Speeds are scaled so the starting circular orbit is 7.7 km/s; times so it is 90 min.
 - Levels: orbit raise (Hohmann), moon transfer (TLI + capture), tumbling target
-  (phasing, transfer, velocity match; a nod to ERASED).
+  (phasing, transfer, velocity match; a nod to Erase).
 - Reference Δv per level is the best two-impulse solution found by the tests.
 - Best scores are kept in the visitor's browser (`localStorage`).
 - Easter egg: type `hohmann` anywhere on the page.

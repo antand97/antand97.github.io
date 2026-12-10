@@ -175,8 +175,8 @@ ${crater(-0.3, -0.2, 0.22)}${crater(0.25, 0.3, 0.16)}${crater(0.05, -0.45, 0.12)
         <g transform="translate(78 102)"><rect x="-34" y="-4" width="22" height="8" fill="#3156ff" stroke="#9db4ff"/><rect x="-10" y="-9" width="20" height="18" rx="2" fill="#e8c26a" stroke="#8a6a1e"/><path d="M10 -3 L19 -12 L28 -8" fill="none" stroke="#dfe4fb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
         <g transform="translate(124 88) rotate(-12)"><rect x="-8" y="-8" width="16" height="16" rx="2" fill="#c9d1ea" stroke="#7d86a8"/><rect x="9" y="-4" width="22" height="8" fill="#3156ff" stroke="#9db4ff"/><circle cx="-9" cy="2" r="2.5" fill="#ff6a4d"/></g>`,
     },
-    erased: {
-      top: 'ERASED', bottom: 'PHASE 0 · CAPTURE', label: 'ERASED', rim: '#ff6a4d', sky: ['#24196a', '#080824'],
+    erase: {
+      top: 'ERASE', bottom: 'ESA · PHASE 0', label: 'Erase', rim: '#ff6a4d', sky: ['#24196a', '#080824'],
       art: `<g fill="#fff" opacity=".7"><circle cx="60" cy="70" r="1"/><circle cx="140" cy="140" r="1.2"/><circle cx="82" cy="150" r=".9"/><circle cx="150" cy="70" r="1"/></g>
         <path d="M46 146 Q70 126 82 120" fill="none" stroke="#ff6a4d" stroke-width="1.6" stroke-dasharray="3 4"/>
         <path d="M84 112 Q98 102 106 98" fill="none" stroke="#ff6a4d" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/>
