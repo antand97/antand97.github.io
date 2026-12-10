@@ -176,7 +176,7 @@ ${crater(-0.3, -0.2, 0.22)}${crater(0.25, 0.3, 0.16)}${crater(0.05, -0.45, 0.12)
         <g transform="translate(124 88) rotate(-12)"><rect x="-8" y="-8" width="16" height="16" rx="2" fill="#c9d1ea" stroke="#7d86a8"/><rect x="9" y="-4" width="22" height="8" fill="#3156ff" stroke="#9db4ff"/><circle cx="-9" cy="2" r="2.5" fill="#ff6a4d"/></g>`,
     },
     erase: {
-      top: 'ERASE', bottom: 'ESA · PHASE 0', label: 'Erase', rim: '#ff6a4d', sky: ['#24196a', '#080824'],
+      top: 'ERASE', bottom: 'ESA · PHASE 0', label: 'ERASE', rim: '#ff6a4d', sky: ['#24196a', '#080824'],
       art: `<g fill="#fff" opacity=".7"><circle cx="60" cy="70" r="1"/><circle cx="140" cy="140" r="1.2"/><circle cx="82" cy="150" r=".9"/><circle cx="150" cy="70" r="1"/></g>
         <path d="M46 146 Q70 126 82 120" fill="none" stroke="#ff6a4d" stroke-width="1.6" stroke-dasharray="3 4"/>
         <path d="M84 112 Q98 102 106 98" fill="none" stroke="#ff6a4d" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/>
@@ -237,6 +237,7 @@ ${crater(-0.3, -0.2, 0.22)}${crater(0.25, 0.3, 0.16)}${crater(0.05, -0.45, 0.12)
     ['Mission analyst', 'Thales Alenia Space', [2023, 6], null, 'work'],
     ['IOS Demo', 'ASI, Phase B1–B2', [2023, 6], null, 'mis'],
     ['SOLARIS', 'ESA, Phase 0–A', [2023, 7], [2023, 12], 'mis'],
+    ['ERASE', 'ESA, Phase 0', [2026, 6], [2026, 10], 'mis'],
   ];
   const yr = ([y, m]) => y + (m - 1) / 12;
   let ticks = '', grid = '';

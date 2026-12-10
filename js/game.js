@@ -151,7 +151,7 @@
         const T = {
           raise: ['Orbit achieved', stars === 3 ? 'Textbook Hohmann. Walter Hohmann would sign this off.' : 'On station. Flight Dynamics has a few notes about efficiency.'],
           moon: ['Captured by Lambert', 'Nominal lunar orbit insertion. The ground station is cheering.'],
-          capture: ['Target captured', 'You synchronized with a tumbling target. That is the Erase job in one sentence.'],
+          capture: ['Target captured', 'You synchronized with a tumbling target. That is the ERASE job in one sentence.'],
         }[L.key];
         let msg = T[1];
         if (ratio < 0.995) msg += ' You beat the reference solution: send Andrea your trajectory.';
