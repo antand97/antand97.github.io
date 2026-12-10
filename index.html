@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrea Musacchio · Mission analysis</title>
+<meta name="description" content="Andrea Musacchio, mission analysis and trajectory optimization engineer at Thales Alenia Space: in-orbit servicing, rendezvous and capture, Δv budgets, thruster layout optimization. Includes a playable Δv challenge.">
+<meta name="theme-color" content="#070a1a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrea Musacchio · Mission analysis & trajectory optimization">
+<meta property="og:description" content="Mission analyst at Thales Alenia Space. ConOps, Δv budgets, rendezvous and capture trajectories, thruster layout optimization. Try the Δv challenge.">
+<meta property="og:image" content="https://antand97.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/BarlowCondensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Andrea Musacchio, back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6.5" fill="#2b4bff"/><circle cx="14" cy="14" r="6.5" fill="#6f8dff" opacity=".5"/><ellipse cx="16" cy="16" rx="13.5" ry="6" fill="none" stroke="#8fb0ff" stroke-width="1.6" transform="rotate(-24 16 16)"/><circle cx="28" cy="11" r="2.3" fill="#ff6a4d"/></svg>
+    <span>Andrea Musacchio</span>
+  </a>
+  <nav class="links scroll" aria-label="Sections">
+    <a href="#missions">Missions</a>
+    <a href="#research">Research</a>
+    <a href="#toolkit">Toolkit</a>
+    <a href="#flightlog">Flight log</a>
+    <a href="#challenge">Δv challenge</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-fig" id="hero-fig" aria-hidden="true"><svg id="hero-svg"></svg></div>
+  <div class="hero-copy">
+    <p class="met" id="met" title="Mission elapsed time since joining Thales Alenia Space in June 2023">
+      <span class="met-dot" aria-hidden="true"></span>
+      <span>Mission elapsed time at Thales Alenia Space</span>
+      <b id="met-val">T+ 3y 190d 00:00:00</b>
+    </p>
+    <h1 id="hero-title">Andrea Musacchio</h1>
+    <p class="role">Mission analysis &amp; trajectory optimization engineer</p>
+    <p class="lede">At Thales Alenia Space in Turin I work out how spacecraft get where they need to be: concepts of operations, Δv budgets, rendezvous and capture trajectories, and the optimizers behind them.</p>
+    <div class="ctas">
+      <a class="btn btn-acc" href="#missions">See the missions</a>
+      <a class="btn" href="#challenge">Play the Δv challenge</a>
+    </div>
+  </div>
+  <div class="hero-figs">
+    <dl class="figs">
+      <div><dt><span id="yrs">3.5</span> yrs</dt><dd>mission analysis at Thales Alenia Space</dd></div>
+      <div><dt>3</dt><dd>space studies, from Phase 0 to Phase B2</dd></div>
+      <div><dt>1</dt><dd>Springer monograph in preparation</dd></div>
+      <div><dt>110/110</dt><dd>MSc Aerospace Engineering, Politecnico di Torino</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="missions" aria-labelledby="missions-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="missions-title">Missions</h2>
+      <p>Three studies at Thales Alenia Space, from first concepts to Phase B design: servicing a satellite in low Earth orbit, capturing a tumbling target, and assembling a gigawatt power plant in space.</p>
+    </div>
+
+    <article class="mission">
+      <div class="patch" data-patch="ios"></div>
+      <div class="m-body">
+        <h3>IOS Demo <span>In-orbit servicing demonstration</span></h3>
+        <p class="m-sum">A low Earth orbit mission funded by the Italian Space Agency to demonstrate in-orbit refueling, component replacement, orbital transfer and atmospheric reentry.</p>
+        <ul>
+          <li>Helped define the concept of operations and designed the orbital maneuvers.</li>
+          <li>Built a Python tool that simulates trajectories in a relative reference frame and analyzes and optimizes maneuvers, with Monte Carlo runs over orbit determination errors, thruster misalignment and other dispersions.</li>
+          <li>The tool writes CCSDS OEM and SPICE BSP files for other software, and was reused on other Thales Alenia Space studies, including <a href="https://www.thalesaleniaspace.com/en/press-releases/thales-alenia-space-signed-contract-european-space-agency-develop-low-earth-orbit" rel="noopener">ESA's LEO Cargo Return Service (LCRS)</a>.</li>
+          <li>Ran orbit analyses in STK and drafted the preliminary FDIR for the mission.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>Relative motion</span><span>Monte Carlo</span><span>STK</span><span>FDIR</span></p>
+      </div>
+      <dl class="m-facts">
+        <div><dt>Customer</dt><dd>Italian Space Agency (ASI)</dd></div>
+        <div><dt>Phase</dt><dd>B1–B2</dd></div>
+        <div><dt>Orbit</dt><dd>LEO</dd></div>
+        <div><dt>Period</dt><dd>Jun 2023 – now</dd></div>
+        <div><dd><a href="https://www.thalesaleniaspace.com/en/press-releases/consortium-companies-led-thales-alenia-space-signs-contract-italian-space-agency" rel="noopener">Press release ↗</a></dd></div>
+      </dl>
+    </article>
+
+    <article class="mission">
+      <div class="patch" data-patch="erased"></div>
+      <div class="m-body">
+        <h3>ERASED <span>Capture of a tumbling target</span></h3>
+        <p class="m-sum">A Phase 0 study of a satellite that has to approach, synchronize with and capture a tumbling target.</p>
+        <ul>
+          <li>Wrote the concept of operations for the whole mission.</li>
+          <li>Ran the Δv budget analysis.</li>
+          <li>Optimized the trajectory all the way to capture, including the final synchronization with the target's tumbling motion.</li>
+        </ul>
+        <p class="tags"><span>ConOps</span><span>Δv budget</span><span>Rendezvous</span><span>Trajectory optimization</span></p>
+      </div>
+      <dl class="m-facts">
+        <div><dt>Phase</dt><dd>0</dd></div>
+        <div><dt>Objective</dt><dd>Capture of a non-cooperative, tumbling target</dd></div>
+        <div><dd><a href="#challenge" data-level="2">Try a capture yourself →</a></dd></div>
+      </dl>
+    </article>
+
+    <article class="mission">
+      <div class="patch" data-patch="solaris"></div>
+      <div class="m-body">
+        <h3>SOLARIS <span>A 1 GW solar power plant in space</span></h3>
+        <p class="m-sum">An ESA feasibility study for space-based solar power at the gigawatt scale.</p>
+        <ul>
+          <li>Ran the trade-offs that selected the operational orbit and the cheapest way to transport the plant there.</li>
+          <li>Estimated station-keeping needs and sized the propellant tanks.</li>
+          <li>Helped define the preliminary concept of operations and the in-orbit assembly strategy.</li>
+        </ul>
+        <p class="tags"><span>Orbit trade-offs</span><span>Transportation</span><span>Station-keeping</span><span>In-orbit assembly</span></p>
+      </div>
+      <dl class="m-facts">
+        <div><dt>Customer</dt><dd>European Space Agency (ESA)</dd></div>
+        <div><dt>Phase</dt><dd>0–A</dd></div>
+        <div><dt>Period</dt><dd>Jul – Dec 2023</dd></div>
+        <div><dd><a href="https://www.thalesaleniaspace.com/en/press-releases/esa-chooses-thales-alenia-space-solaris-feasibility-study" rel="noopener">Press release ↗</a></dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section class="band band-blue" id="research" aria-labelledby="research-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="research-title">Research</h2>
+      <p>Internal research at Thales Alenia Space since 2023, now growing into a book.</p>
+    </div>
+
+    <div class="mono">
+      <div class="mono-copy">
+        <div class="mono-title">
+          <div class="patch patch-sm" data-patch="thrusters"></div>
+          <div>
+            <h3>Thruster layout optimization</h3>
+            <p class="mono-sub">Springer monograph, in preparation</p>
+          </div>
+        </div>
+        <p>How many thrusters, where, pointing which way, and which ones to fire right now? The monograph grows out of a Python tool I built that places thrusters and sets their orientation to meet mission needs, using mixed-integer programming (COIN-CBC, Google OR-Tools) and nonlinear optimization (SNOPT, IPOPT through pygmo).</p>
+        <div class="steps">
+          <div>
+            <h4>Layout</h4>
+            <p>With a colleague, a hierarchical global optimization that sets the position and the direction of every thruster cluster together.</p>
+          </div>
+          <div>
+            <h4>Real-time dispatch</h4>
+            <p>My focus: a method that pairs a neural network with linear programming to find the correct dispatch solution, fast enough to run on board.</p>
+          </div>
+        </div>
+      </div>
+      <figure class="disp">
+        <div class="disp-fig"><svg id="disp-svg" viewBox="0 0 400 340" role="img" aria-label="Top view of a spacecraft with eight thrusters; the thrusters chosen for the commanded force and torque fire"></svg></div>
+        <div class="disp-ctl" role="group" aria-label="Commanded force and torque">
+          <button type="button" data-cmd="0" class="on">Push +x</button>
+          <button type="button" data-cmd="1">Push +y</button>
+          <button type="button" data-cmd="2">Spin</button>
+          <button type="button" data-cmd="3">Push and spin</button>
+        </div>
+        <figcaption><b id="disp-read">Firing T3, T5</b><span>Toy example: a planar 8-thruster layout. Your browser solves the minimum-propellant LP for each command by checking every vertex; the neural-network step from the book is not shown.</span></figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub-h">More from the research bench</h3>
+    <div class="bench">
+      <div><h4>Low-thrust trajectory optimization</h4><p>Optimizes low-thrust trajectories both symbolically, with the Heyoka Taylor integrator, and on the GPU with Numba and CUDA.</p></div>
+      <div><h4>Mission timeline planner</h4><p>Schedules a mission and checks data and power budgets against visibility windows and sunlight.</p></div>
+      <div><h4>Weak-stability-boundary transfers</h4><p>Co-developed an optimizer for low-energy transfers to the Moon.</p></div>
+      <div><h4>Perturbed propagator in C++</h4><p>Co-developed a propagator with gravity harmonics, atmospheric density models and other perturbations.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="toolkit" aria-labelledby="toolkit-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="toolkit-title">Toolkit</h2>
+      <p>What goes into the payload bay on every study.</p>
+    </div>
+    <div class="kit">
+      <div>
+        <h3>Mission analysis</h3>
+        <p class="chips"><span>Concepts of operations</span><span>Δv budgets</span><span>Rendezvous and capture</span><span>Relative motion</span><span>Orbital maneuvers</span><span>Station-keeping</span><span>Low-thrust trajectories</span><span>Lunar transfers</span><span>B-plane targeting</span><span>Monte Carlo dispersions</span><span>FDIR</span><span>Data and power budgets</span></p>
+      </div>
+      <div>
+        <h3>Optimization and ML</h3>
+        <p class="chips"><span>Mixed-integer programming</span><span>Nonlinear programming</span><span>Linear programming</span><span>Hierarchical global optimization</span><span>Neural networks</span><span>pygmo / pagmo</span><span>SNOPT</span><span>IPOPT</span><span>COIN-CBC</span><span>Google OR-Tools</span></p>
+      </div>
+      <div>
+        <h3>Software</h3>
+        <p class="chips"><span>Python</span><span>C++</span><span>MATLAB</span><span>Simulink</span><span>Numba / CUDA</span><span>Heyoka</span><span>Ada (code review)</span><span>Git</span><span>GitLab CI/CD</span></p>
+      </div>
+      <div>
+        <h3>Tools and standards</h3>
+        <p class="chips"><span>STK</span><span>GMAT</span><span>ESA GODOT</span><span>CCSDS OEM</span><span>SPICE</span><span>DO-178C (training)</span><span>Linux</span><span>Windows</span></p>
+      </div>
+    </div>
+    <div class="kit-foot">
+      <p><b>Languages</b> Italian (native), English (IELTS 7.0)</p>
+      <p><b>Off duty</b> Tabletop and video games, hiking, and machine learning for space.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band band-deep" id="flightlog" aria-labelledby="flightlog-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="flightlog-title">Flight log</h2>
+      <p>Ten years from the first lecture on orbital mechanics to mission studies, drawn to scale.</p>
+    </div>
+    <div class="gantt" id="gantt" role="img" aria-label="Timeline from 2016 to today: Bachelor's degree 2016 to 2019, Master's degree 2019 to 2022, thesis at AerisGate in 2022, freelance flight dynamics 2022 to 2023, TXT e-tech in 2023, Thales Alenia Space since June 2023 with SOLARIS in 2023 and IOS Demo since 2023."></div>
+    <div class="log">
+      <article>
+        <h3>Mission analyst and operations engineer</h3>
+        <p class="log-meta">Thales Alenia Space, Turin · Jun 2023 – now</p>
+        <p>IOS Demo, ERASED and SOLARIS, plus the internal research above.</p>
+      </article>
+      <article>
+        <h3>Software engineer</h3>
+        <p class="log-meta">TXT e-tech, Turin · Apr – Jun 2023</p>
+        <p>Code review of aircraft on-board computer software written in Ada; DO-178C training.</p>
+      </article>
+      <article>
+        <h3>Freelance flight dynamics engineer</h3>
+        <p class="log-meta">AerisGate, remote · Sep 2022 – Feb 2023</p>
+        <p>Carried on the thesis work: station-keeping applications for generic orbits with ESA GODOT and pygmo, and the GitLab repository and CI/CD pipeline.</p>
+      </article>
+      <article>
+        <h3>Master's thesis: mission analysis and trajectory optimization</h3>
+        <p class="log-meta">AerisGate, remote · Mar – Jul 2022</p>
+        <p>Python applications on ESA GODOT and pygmo: local trajectory optimization tested on an Earth–Moon free-return trajectory and an Earth–Mars transfer with B-plane targeting and circularization at arrival; in-plane station-keeping by bisection for Earth observation satellites in Sun-synchronous orbits; a GitLab repository and wiki for the contributors.</p>
+      </article>
+      <article>
+        <h3>MSc Aerospace Engineering, space specialization</h3>
+        <p class="log-meta">Politecnico di Torino · 2019 – 2022 · 110/110</p>
+        <p>Also in the “Giovani Talenti” programme, the Politecnico's path of excellence for students in the top 5%.</p>
+      </article>
+      <article>
+        <h3>BSc Aerospace Engineering</h3>
+        <p class="log-meta">Politecnico di Torino · 2016 – 2019 · 108/110</p>
+        <p>Where the orbits started.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band band-console" id="challenge" aria-labelledby="challenge-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="challenge-title">Δv challenge</h2>
+      <p>Grab the satellite, drag to set a burn, let go to fire. Two-body dynamics with patched conics, impulsive burns, and a propellant budget. Spend as little Δv as you can.</p>
+    </div>
+
+    <div class="game" id="game">
+      <div class="g-tabs" role="tablist" aria-label="Missions">
+        <button type="button" role="tab" class="g-tab" data-level="0" aria-selected="true"><small>Training</small>Orbit raise<i class="best" data-best="0"></i></button>
+        <button type="button" role="tab" class="g-tab" data-level="1" aria-selected="false"><small>Mission</small>Moon transfer<i class="best" data-best="1"></i></button>
+        <button type="button" role="tab" class="g-tab" data-level="2" aria-selected="false"><small>Bonus</small>Tumbling target<i class="best" data-best="2"></i></button>
+      </div>
+      <div class="g-main">
+        <div class="g-screen">
+          <canvas id="dvc" aria-label="Δv challenge: drag from the satellite to set a burn, release to fire"></canvas>
+          <p class="g-hint" id="g-hint">Drag from the satellite</p>
+          <div class="g-over" id="g-over" hidden>
+            <div class="g-card" role="dialog" aria-modal="false" aria-labelledby="ov-title">
+              <p class="ov-stars" id="ov-stars" aria-hidden="true"></p>
+              <h3 id="ov-title">Orbit achieved</h3>
+              <p id="ov-msg"></p>
+              <dl id="ov-stats"></dl>
+              <div class="ov-btns">
+                <button type="button" class="btn" id="ov-retry">Try again</button>
+                <button type="button" class="btn btn-acc" id="ov-next">Next mission</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <aside class="g-side">
+          <p class="g-brief" id="g-brief"></p>
+          <div class="g-dv">
+            <div class="g-dv-row"><span>Δv used</span><b id="h-dv">0 m/s</b></div>
+            <div class="g-bar"><i id="h-bar"></i></div>
+            <div class="g-dv-row g-dv-small"><span>Budget <b id="h-budget">–</b></span><span>Reference <b id="h-par">–</b></span></div>
+          </div>
+          <dl class="g-read">
+            <div><dt>Mission time</dt><dd id="h-t">T+ 0:00</dd></div>
+            <div><dt>Orbiting</dt><dd id="h-frame">Tsiolkovsky</dd></div>
+            <div><dt id="h-l1">Radius</dt><dd id="h-v1">–</dd></div>
+            <div><dt id="h-l2">Speed</dt><dd id="h-v2">–</dd></div>
+            <div><dt id="h-l3">Periapsis</dt><dd id="h-v3">–</dd></div>
+            <div><dt id="h-l4">Apoapsis</dt><dd id="h-v4">–</dd></div>
+          </dl>
+          <p class="g-msg" id="h-msg" aria-live="polite"></p>
+          <ol class="g-log" id="h-log"></ol>
+          <div class="g-ctl">
+            <button type="button" class="btn" id="b-play">Coast</button>
+            <button type="button" class="btn" id="b-warp" aria-label="Time warp">×1</button>
+            <button type="button" class="btn" id="b-reset">Reset</button>
+            <button type="button" class="btn tog" id="b-guide" aria-pressed="true">Guidance</button>
+            <button type="button" class="btn tog" id="b-snap" aria-pressed="false">Snap</button>
+          </div>
+          <p class="g-keys">Space pause · R reset · Shift snaps the burn to prograde, retrograde or radial · Distances in body radii, speeds scaled to m/s.</p>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band-contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact">
+    <div>
+      <h2 id="contact-title">Open a comm link</h2>
+      <p>Working on a mission that needs a trajectory, a Δv budget or an optimizer, or just want to compare notes on Lambert solvers? I'm happy to talk.</p>
+      <p class="where">Based in Turin, Italy.</p>
+    </div>
+    <ul class="uplinks">
+      <li><a id="mail" href="#contact"><span>Email</span><b id="mail-txt">andreamusacchio97 [at] gmail.com</b></a></li>
+      <li><a href="https://www.linkedin.com/in/andrea-musacchio/" rel="noopener"><span>LinkedIn</span><b>in/andrea-musacchio</b></a></li>
+      <li><a href="https://github.com/antand97" rel="noopener"><span>GitHub</span><b>antand97</b></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>© <span id="yr">2026</span> Andrea Musacchio. Hand-built static site, no tracking, propagated with RK4.</p>
+  <p>No spacecraft were harmed in the making of this site. A few were lithobraked during testing.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="js/main.js" defer></script>
+<script src="js/thrusters.js" defer></script>
+<script src="js/dv-physics.js" defer></script>
+<script src="js/game.js" defer></script>
+</body>
+</html>
